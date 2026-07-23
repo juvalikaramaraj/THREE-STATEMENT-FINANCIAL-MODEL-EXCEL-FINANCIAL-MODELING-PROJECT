@@ -1,107 +1,146 @@
-📊 Three-Statement Financial Model & Forecasting – Polyspin Exports Ltd. (FY2023–FY2029)
-Overview
+📊 Three Statement Financial Model – Polyspin Exports Ltd
+📌 Project Overview
 
-This project is a complete Three-Statement Financial Model built in Microsoft Excel using the historical financial statements of Polyspin Exports Ltd. The model integrates the Income Statement, Balance Sheet, and Cash Flow Statement into a dynamic forecasting model driven by key business assumptions.
+This project is a comprehensive Three Statement Financial Model developed in Microsoft Excel for Polyspin Exports Ltd. The model integrates the Income Statement, Balance Sheet, and Cash Flow Statement into a fully linked financial model with historical analysis, forecasting, sensitivity analysis, financial ratios, and an interactive dashboard.
 
-The project demonstrates practical financial modeling techniques used by investment banking, equity research, FP&A, and corporate finance professionals.
+The objective of this project is to demonstrate practical financial modeling, forecasting, and business analysis skills used by FP&A, Corporate Finance, Equity Research, and Investment Banking professionals.
 
-Project Objectives
-Analyze historical financial performance.
-Build an integrated three-statement financial model.
-Forecast financial statements for FY2027–FY2029.
-Evaluate working capital efficiency.
-Project future profitability and cash flows.
-Create an interactive dashboard for financial analysis.
-Features
-Historical Financial Statement Analysis
-Dynamic Assumption Sheet
-Revenue & Cost Forecasting
-Working Capital Forecasting (DIO, DSO, DPO)
-Fixed Asset & Depreciation Schedule
-Debt & Interest Schedule
-Integrated Income Statement
-Forecast Balance Sheet
-Forecast Cash Flow Statement
-Ratio Analysis
-Interactive Excel Dashboard with Charts & KPIs
-Model Structure
+🎯 Project Objectives
+Build a fully linked three-statement financial model
+Analyze historical financial performance
+Forecast future financial statements
+Evaluate profitability, liquidity, leverage, and efficiency
+Perform sensitivity analysis on key assumptions
+Visualize business performance through an interactive dashboard
+🛠️ Tools Used
+Microsoft Excel
+Financial Modeling
+Financial Statement Analysis
+Forecasting
+Dashboard Design
+Sensitivity Analysis
+📂 Workbook Structure
 Cover Sheet
 │
 ├── Assumptions
 ├── Historical Income Statement
 ├── Historical Balance Sheet
 ├── Historical Cash Flow Statement
-│
 ├── Forecast Income Statement
 ├── Forecast Balance Sheet
 ├── Forecast Cash Flow Statement
-├── Ratio Analysis
+├── Ratios
+├── Sensitivity Analysis
 └── Dashboard
-Key Financial Metrics
-Revenue Growth
+📈 Historical Analysis
+
+The model includes historical financial statements for:
+
+Revenue
+Operating Expenses
 EBITDA
 EBIT
-Net Profit
-EPS
-Gross Margin
-Operating Margin
+Profit Before Tax
+Profit After Tax
+Assets
+Liabilities
+Equity
+Cash Flow
+📊 Forecasting
+
+The financial model forecasts future performance using assumption-driven calculations for:
+
+Revenue Growth
+Material Cost
+Manufacturing Cost
+Employee Cost
+Other Operating Expenses
+Depreciation
+Interest Expense
+Tax Rate
+Working Capital
+📉 Financial Ratios
+
+The model calculates important financial ratios including:
+
+Profitability
+EBITDA Margin
+EBIT Margin
+Net Profit Margin
 ROE
-ROCE
+ROA
+Liquidity
 Current Ratio
+Quick Ratio
+Leverage
 Debt-to-Equity Ratio
-Inventory Days (DIO)
-Receivable Days (DSO)
-Payable Days (DPO)
+Interest Coverage Ratio
+Efficiency
+DSO (Days Sales Outstanding)
+DIO (Days Inventory Outstanding)
+DPO (Days Payable Outstanding)
 Cash Conversion Cycle (CCC)
-Dashboard Highlights
+📌 Sensitivity Analysis
+
+The model includes a sensitivity analysis to evaluate the impact of changes in key assumptions, such as:
+
+Revenue Growth
+Operating Costs
+Profit After Tax (PAT)
+Debt-to-Equity Ratio
+
+This enables users to assess different business scenarios and understand how financial performance changes under varying assumptions.
+
+📊 Dashboard Features
+
+The interactive dashboard provides visual insights into:
+
 Revenue Trend
-Profitability Analysis
+PAT Trend
+Profitability Trend
+Working Capital Days
+Cash & Cash Equivalents
+Key Financial Ratios
+Forecast Performance
+📷 Dashboard Preview
+
+(Add a screenshot of your dashboard here.)
+
+💼 Skills Demonstrated
+Financial Modeling
+Three Statement Modeling
+Financial Forecasting
+Excel Formula Design
+Financial Statement Analysis
+Sensitivity Analysis
+Dashboard Development
 Working Capital Analysis
-Cash Position
-Debt Analysis
-Financial Ratios
-Forecast vs Historical Comparison
-Tools Used
-Microsoft Excel
-Financial Modeling
-Financial Statement Analysis
-Forecasting Techniques
-Data Visualization
-Excel Formulas
-Charts & Dashboards
-Skills Demonstrated
-Financial Modeling
-Financial Statement Analysis
-Forecasting
-Corporate Finance
-FP&A
-Excel Dashboard Development
 Ratio Analysis
-Working Capital Management
-Business Valuation Fundamentals
-Data Source
+Corporate Finance
+📚 Learning Outcomes
 
-Historical financial data has been collected from:
+Through this project, I strengthened my understanding of:
 
-Polyspin Exports Ltd. Annual Reports
-Publicly available financial statements
-Learning Outcomes
+Linking financial statements
+Building assumption-driven forecasts
+Working capital forecasting
+Financial ratio analysis
+Business performance evaluation
+Excel-based financial modeling best practices
+🚀 Future Enhancements
+DCF Valuation Model
+Scenario Analysis (Base, Bull, Bear)
+Monte Carlo Simulation
+Dynamic Excel Controls
+KPI Traffic Lights
+Automatic Error Checks
+Advanced Valuation Dashboard
+👩‍💼 Author
 
-Through this project, I developed practical experience in:
-
-Building integrated three-statement financial models
-Linking financial statements with Excel formulas
-Developing forecasting assumptions
-Performing ratio and working capital analysis
-Designing professional finance dashboards
-Disclaimer
-
-This project is created solely for educational and portfolio purposes. Forecasts are based on assumptions and should not be considered investment advice.
-
-Author
 Juvalika R
-MBA Finance
-Aspiring Financial Analyst | Financial Modeling | Excel | FP&A | Corporate Finance
-Juvalika R
-MBA Finance
-Aspiring Financial Analyst | Financial Modeling | Excel | FP&A | Corporate Finance
+
+MBA Finance | Financial Modeling | FP&A | Business Analytics
+
+⭐ If you found this project useful, please consider giving it a star on GitHub!
+
+
