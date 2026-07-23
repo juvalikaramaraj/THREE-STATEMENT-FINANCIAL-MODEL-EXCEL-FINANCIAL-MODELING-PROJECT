@@ -1,25 +1,40 @@
-📊 Three Statement Financial Model – Polyspin Exports Ltd
-📌 Project Overview
+# 📊 Three Statement Financial Model – Polyspin Exports Ltd
 
-This project is a comprehensive Three Statement Financial Model developed in Microsoft Excel for Polyspin Exports Ltd. The model integrates the Income Statement, Balance Sheet, and Cash Flow Statement into a fully linked financial model with historical analysis, forecasting, sensitivity analysis, financial ratios, and an interactive dashboard.
+## 📌 Project Overview
 
-The objective of this project is to demonstrate practical financial modeling, forecasting, and business analysis skills used by FP&A, Corporate Finance, Equity Research, and Investment Banking professionals.
+This project is a comprehensive **Three Statement Financial Model** developed in **Microsoft Excel** for **Polyspin Exports Ltd**.
 
-🎯 Project Objectives
-Build a fully linked three-statement financial model
-Analyze historical financial performance
-Forecast future financial statements
-Evaluate profitability, liquidity, leverage, and efficiency
-Perform sensitivity analysis on key assumptions
-Visualize business performance through an interactive dashboard
-🛠️ Tools Used
-Microsoft Excel
-Financial Modeling
-Financial Statement Analysis
-Forecasting
-Dashboard Design
-Sensitivity Analysis
-📂 Workbook Structure
+The model integrates the **Income Statement**, **Balance Sheet**, and **Cash Flow Statement** into a fully linked financial model with historical analysis, forecasting, sensitivity analysis, financial ratios, and an interactive dashboard.
+
+This project demonstrates practical financial modeling and forecasting skills used in **FP&A, Corporate Finance, Equity Research, and Investment Banking**.
+
+---
+
+## 🎯 Project Objectives
+
+- Build a fully linked Three Statement Financial Model
+- Analyze historical financial performance
+- Forecast future financial statements
+- Evaluate profitability, liquidity, leverage, and efficiency
+- Perform sensitivity analysis
+- Create an interactive financial dashboard
+
+---
+
+## 🛠 Tools Used
+
+- Microsoft Excel
+- Financial Modeling
+- Financial Statement Analysis
+- Forecasting
+- Dashboard Design
+- Sensitivity Analysis
+
+---
+
+## 📂 Workbook Structure
+
+```
 Cover Sheet
 │
 ├── Assumptions
@@ -32,115 +47,143 @@ Cover Sheet
 ├── Ratios
 ├── Sensitivity Analysis
 └── Dashboard
-📈 Historical Analysis
+```
+
+---
+
+## 📈 Historical Analysis
 
 The model includes historical financial statements for:
 
-Revenue
-Operating Expenses
-EBITDA
-EBIT
-Profit Before Tax
-Profit After Tax
-Assets
-Liabilities
-Equity
-Cash Flow
-📊 Forecasting
+- Revenue
+- Operating Expenses
+- EBITDA
+- EBIT
+- Profit Before Tax (PBT)
+- Profit After Tax (PAT)
+- Assets
+- Liabilities
+- Equity
+- Cash Flow
 
-The financial model forecasts future performance using assumption-driven calculations for:
+---
 
-Revenue Growth
-Material Cost
-Manufacturing Cost
-Employee Cost
-Other Operating Expenses
-Depreciation
-Interest Expense
-Tax Rate
-Working Capital
-📉 Financial Ratios
+## 📊 Forecast Model
 
-The model calculates important financial ratios including:
+Forecasts are driven by key assumptions including:
 
-Profitability
-EBITDA Margin
-EBIT Margin
-Net Profit Margin
-ROE
-ROA
-Liquidity
-Current Ratio
-Quick Ratio
-Leverage
-Debt-to-Equity Ratio
-Interest Coverage Ratio
-Efficiency
-DSO (Days Sales Outstanding)
-DIO (Days Inventory Outstanding)
-DPO (Days Payable Outstanding)
-Cash Conversion Cycle (CCC)
-📌 Sensitivity Analysis
+- Revenue Growth
+- Material Cost
+- Manufacturing Cost
+- Employee Cost
+- Other Operating Expenses
+- Depreciation
+- Interest Expense
+- Tax Rate
+- Working Capital
 
-The model includes a sensitivity analysis to evaluate the impact of changes in key assumptions, such as:
+---
 
-Revenue Growth
-Operating Costs
-Profit After Tax (PAT)
-Debt-to-Equity Ratio
+## 📉 Financial Ratios
 
-This enables users to assess different business scenarios and understand how financial performance changes under varying assumptions.
+### Profitability Ratios
 
-📊 Dashboard Features
+- EBITDA Margin
+- EBIT Margin
+- Net Profit Margin
+- Return on Equity (ROE)
+- Return on Assets (ROA)
 
-The interactive dashboard provides visual insights into:
+### Liquidity Ratios
 
-Revenue Trend
-PAT Trend
-Profitability Trend
-Working Capital Days
-Cash & Cash Equivalents
-Key Financial Ratios
-Forecast Performance
-📷 Dashboard Preview
+- Current Ratio
+- Quick Ratio
 
-(Add a screenshot of your dashboard here.)
+### Leverage Ratios
 
-💼 Skills Demonstrated
-Financial Modeling
-Three Statement Modeling
-Financial Forecasting
-Excel Formula Design
-Financial Statement Analysis
-Sensitivity Analysis
-Dashboard Development
-Working Capital Analysis
-Ratio Analysis
-Corporate Finance
-📚 Learning Outcomes
+- Debt-to-Equity Ratio
+- Interest Coverage Ratio
 
-Through this project, I strengthened my understanding of:
+### Efficiency Ratios
 
-Linking financial statements
-Building assumption-driven forecasts
-Working capital forecasting
-Financial ratio analysis
-Business performance evaluation
-Excel-based financial modeling best practices
-🚀 Future Enhancements
-DCF Valuation Model
-Scenario Analysis (Base, Bull, Bear)
-Monte Carlo Simulation
-Dynamic Excel Controls
-KPI Traffic Lights
-Automatic Error Checks
-Advanced Valuation Dashboard
-👩‍💼 Author
+- Days Sales Outstanding (DSO)
+- Days Inventory Outstanding (DIO)
+- Days Payable Outstanding (DPO)
+- Cash Conversion Cycle (CCC)
 
-Juvalika R
+---
 
-MBA Finance | Financial Modeling | FP&A | Business Analytics
+## 📌 Sensitivity Analysis
 
-⭐ If you found this project useful, please consider giving it a star on GitHub!
+The model includes sensitivity analysis to evaluate the impact of changes in:
+
+- Revenue Growth
+- Material Cost
+- Profit After Tax (PAT)
+- Debt-to-Equity Ratio
+
+---
+
+## 📊 Dashboard Features
+
+The dashboard includes:
+
+- Revenue Trend
+- PAT Trend
+- Profitability Trend
+- Working Capital Days
+- Cash & Cash Equivalents
+- Financial Ratios
+- Historical vs Forecast Analysis
+
+---
+
+## 💼 Skills Demonstrated
+
+- Financial Modeling
+- Three Statement Modeling
+- Financial Forecasting
+- Excel Modeling
+- Financial Statement Analysis
+- Sensitivity Analysis
+- Dashboard Development
+- Working Capital Analysis
+- Ratio Analysis
+- Corporate Finance
+
+---
+
+## 📚 Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Building integrated financial statements
+- Forecasting business performance
+- Working capital analysis
+- Ratio analysis
+- Dashboard creation
+- Assumption-driven financial modeling
+
+---
+
+## 🚀 Future Improvements
+
+- Discounted Cash Flow (DCF) Valuation
+- Scenario Analysis (Base, Bull & Bear)
+- Automated Error Checks
+- Dynamic Dashboard Controls
+- Advanced Sensitivity Analysis
+
+---
+
+## 👩‍💼 Author
+
+**Juvalika R**
+
+MBA Finance | Financial Modeling | Business Analytics | Excel
+
+---
+
+## ⭐ If you found this project useful, please consider giving it a star!
 
 
